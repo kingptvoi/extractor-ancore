@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "data_adaugare": "2026-12-19 17:33:38",
+        "text_original": "Ieri m-am întâlnit cu Alex în Parcul Herăstrău și am râs cu poftă amintindu-ne de liceu.",
+        "ancore": {
+            "persoane": [
+                "Alex"
+            ],
+            "locatii": [
+                "Parcul Herăstrău",
+                "liceu"
+            ],
+            "emotii": [
+                "bucurie",
+                "nostalgie"
+            ]
+        }
+    },
+    {
+        "id": 2,
+        "data_adaugare": "2026-12-19 17:33:39",
+        "text_original": "Bunica m-a așteptat la gara din Cluj cu plăcinte calde, iar emoția revederii m-a copleșit.",
+        "ancore": {
+            "persoane": [
+                "bunica",
+                "nepot"
+            ],
+            "locatii": [
+                "Cluj",
+                "gară"
+            ],
+            "emotii": [
+                "emoție",
+                "bucurie",
+                "nostalgie"
+            ]
+        }
+    },
+    {
+        "id": 3,
+        "data_adaugare": "2026-12-19 17:33:40",
+        "text_original": "Am stat singur în cameră toată seara, ascultând ploaia și simțind o ușoară neliniște înainte de examen.",
+        "ancore": {
+            "persoane": [],
+            "locatii": [
+                "cameră"
+            ],
+            "emotii": [
+                "neliniște"
+            ]
+        }
+    },
+    {
+        "id": 4,
+        "data_adaugare": "2026-12-19 17:35:03",
+        "text_original": "Salutare tuturor, numele meu este Radacina!",
+        "ancore": {
+            "persoane": [
+                "Radacina"
+            ],
+            "locatii": [],
+            "emotii": []
+        }
+    }
+]

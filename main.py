@@ -9,7 +9,10 @@ def incarca_db() -> list[dict]:
     if not os.path.exists(FISIER_DB):
         return []
     with open(FISIER_DB, "r", encoding="utf-8") as f:
-        return json.load(f)
+        continut = f.read().strip()
+    if not continut:
+        return []
+    return json.loads(continut)
 
 def salveaza_in_db(text: str, ancore: dict):
     db = incarca_db()
