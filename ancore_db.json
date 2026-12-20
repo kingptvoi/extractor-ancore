@@ -62,5 +62,22 @@
             "locatii": [],
             "emotii": []
         }
+    },
+    {
+        "id": 5,
+        "data_adaugare": "2026-12-19 20:37:58",
+        "text_original": "Ieri m-am întâlnit cu Alex în Parcul Herăstrău și am râs cu poftă amintindu-ne de liceu.",
+        "ancore": {
+            "persoane": [
+                "Alex"
+            ],
+            "locatii": [
+                "Parcul Herăstrău"
+            ],
+            "emotii": [
+                "bucurie",
+                "nostalgie"
+            ]
+        }
     }
 ]
